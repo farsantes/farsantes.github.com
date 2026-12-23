@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/fuentes/l0kvzz/li-meng-yan", {data:[{}],fetch:[],mutations:void 0});

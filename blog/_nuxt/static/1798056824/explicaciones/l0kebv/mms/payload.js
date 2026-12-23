@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/explicaciones/l0kebv/mms", {data:[{}],fetch:[],mutations:void 0});

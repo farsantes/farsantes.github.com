@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/fuentes/l0kxsx/josep-pamies", {data:[{}],fetch:[],mutations:void 0});

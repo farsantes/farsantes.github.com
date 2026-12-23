@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/fuentes/mlxukg/anthony-phan", {data:[{}],fetch:[],mutations:void 0});

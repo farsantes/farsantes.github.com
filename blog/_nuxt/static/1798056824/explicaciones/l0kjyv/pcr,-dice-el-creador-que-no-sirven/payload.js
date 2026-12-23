@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/explicaciones/l0kjyv/pcr,-dice-el-creador-que-no-sirven", {data:[{}],fetch:[],mutations:void 0});

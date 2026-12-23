@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/fuentes/l0kpeb/daniel-estulin", {data:[{}],fetch:[],mutations:void 0});

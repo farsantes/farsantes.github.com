@@ -98,7 +98,7 @@ const fuentes = [
     id: "mdqotv",
     name: "Andreas Kalcker",
     description: "Medicina Alternativa y Biofísica Natural",
-    image: "https://sdestendhal.com/wp-content/uploads/2019/05/El_MMS_Pegarle_un_poquito_a_la_lej%C3%ADa_no_cura_el_autismo.jpg",
+    image: "https://preview.redd.it/xr965y6h1ep61.jpg?width=225&format=pjpg&auto=webp&s=6a70e53763308e117aef7b7142256ee9272e2efb",
     // audience: "5.259 (lbry.tv)"",
     // audience: "5.885 (twitter)"",
     audience: "515.400 (youtube Misión Vida)",
@@ -188,12 +188,12 @@ const fuentes = [
     audience: "380.000 (video facebook)", //https://www.facebook.com/marije.berkelaar/videos/2660544030643541/
     tags: []
   },
-  {
-    id: "mhxqxb",
-    name: "mentealternativa.com",
-    audience: "17.511 (facebook)", //https://www.facebook.com/mentealt
-    tags: []
-  },
+  // {
+  //   id: "mhxqxb",
+  //   name: "mentealternativa.com",
+  //   audience: "17.511 (facebook)", //https://www.facebook.com/mentealt
+  //   tags: []
+  // },
   // { name: "Pilar Baselga" }, //nomoriridiota.blogspot.com
   {
     id: "l0kybl",

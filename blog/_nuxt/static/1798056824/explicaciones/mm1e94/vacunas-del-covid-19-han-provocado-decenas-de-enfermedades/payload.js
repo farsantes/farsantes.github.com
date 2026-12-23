@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/explicaciones/mm1e94/vacunas-del-covid-19-han-provocado-decenas-de-enfermedades", {data:[{}],fetch:[],mutations:void 0});

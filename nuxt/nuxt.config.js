@@ -1,8 +1,53 @@
+import fs from 'fs'
+import path from 'path'
+
+function getPostRoutes() {
+  const src = fs.readFileSync(path.resolve(__dirname, 'src/store/posts.ts'), 'utf8')
+  const cleaned = src
+    .split('\n')
+    .filter((line) => !line.trim().startsWith('//'))
+    .join('\n')
+  const routes = []
+  const slugify = (postName = '') =>
+    postName
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .toLowerCase()
+      .replace(/\?/g, '')
+      .replace(/ +/g, '-')
+  for (const group of ['explicaciones', 'fuentes']) {
+    const m = cleaned.match(new RegExp(`const\\s+${group}\\s*=\\s*\\[([\\s\\S]*?)\\n\\]`))
+    if (!m) continue
+    const block = m[1]
+    const entryRegex = /\{([\s\S]*?)\}/g
+    let entry
+    while ((entry = entryRegex.exec(block))) {
+      const idMatch = entry[1].match(/id:\s*"([^"]+)"/)
+      const nameMatch = entry[1].match(/name:\s*"([^"]+)"/)
+      if (idMatch && nameMatch) {
+        routes.push(`/${group}/${idMatch[1]}/${slugify(nameMatch[1])}`)
+      }
+    }
+  }
+  return routes
+}
+
 export default {
   srcDir: "./src",
-  // target: 'static',
+  target: 'static',
+  head: {
+    htmlAttrs: {
+      lang: 'es'
+    }
+  },
+  pwa: {
+    meta: {
+      lang: 'es'
+    }
+  },
   generate: {
-    dir: '../blog'
+    dir: '../blog',
+    routes: getPostRoutes
   },
   router: {
     base: "/blog"
@@ -61,9 +106,6 @@ export default {
     gzip: true,
   },
   build: {
-    analyze: {
-      excludeAssets: /lang-/
-    },
     extend(config) {
       config.resolve.alias["vue"] = "vue/dist/vue.common";
       config.stats = "minimal";

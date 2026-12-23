@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/explicaciones/mlxm5k/bill-gates-y-el-autismo-en-vietnam", {data:[{}],fetch:[],mutations:void 0});

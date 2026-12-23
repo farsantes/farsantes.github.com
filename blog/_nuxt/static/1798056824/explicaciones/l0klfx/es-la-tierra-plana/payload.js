@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/explicaciones/l0klfx/es-la-tierra-plana", {data:[{}],fetch:[],mutations:void 0});

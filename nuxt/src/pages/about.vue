@@ -30,7 +30,11 @@
     <p>
       Mi nombre es Oscar Gardiazabal, Arquitecto e Ingeniero de Software. Puedes
       encontrar más sobre mí en
-      <a @click="open('https://reddit.com/r/trollderiu/comments/kuf3aw/about')">
+      <a
+        href="https://reddit.com/r/trollderiu/comments/kuf3aw/about"
+        target="_blank"
+        rel="noopener"
+      >
         reddit.com
       </a>
     </p>
@@ -42,7 +46,9 @@
       código lo puedes encontrar en:
       <a
         style="display: block"
-        @click="open('https://github.com/farsantes/farsantes.github.com')"
+        href="https://github.com/farsantes/farsantes.github.com"
+        target="_blank"
+        rel="noopener"
       >
         github.com/farsantes/farsantes.github.com
       </a>
@@ -54,13 +60,6 @@
 import Vue from "@/libraries/vue";
 export default Vue.extend({
   name: "About",
-  methods: {
-    open(url: string) {
-      if ("undefined" != typeof open) {
-        open(url);
-      }
-    },
-  },
 });
 </script>
 

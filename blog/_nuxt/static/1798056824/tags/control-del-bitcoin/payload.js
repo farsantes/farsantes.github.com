@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/tags/control-del-bitcoin", {data:[{}],fetch:[],mutations:void 0});

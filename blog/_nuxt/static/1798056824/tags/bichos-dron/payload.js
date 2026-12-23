@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/tags/bichos-dron", {data:[{}],fetch:[],mutations:void 0});

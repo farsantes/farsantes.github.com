@@ -42,8 +42,11 @@
           </div>
 
           <footer>
-            <!-- v-if="post.tags && post.tags.length" -->
-            <div class="ui-post-meta ui-post-tag" itemprop="keywords">
+            <div
+              v-if="post.tags && post.tags.length"
+              class="ui-post-meta ui-post-tag"
+              itemprop="keywords"
+            >
               <v-icon small style="margin-right: 7px">mdi-tag-outline</v-icon>
               <router-link
                 v-for="tag in post.tags"
@@ -90,9 +93,8 @@ export default Vue.extend({
             return p.id && p.tags.includes(tag);
           });
           for (const post of gPosts) {
-            post.group = g;
+            posts.push({ ...post, group: g });
           }
-          posts.push(...gPosts);
         }
         return posts;
       }
@@ -153,13 +155,13 @@ export default Vue.extend({
   font-size: 28px;
   border-bottom: 0;
 }
-ui-post-title a {
+.ui-post-title a {
   cursor: pointer;
   /* color: $darkTextColor; */
   transition: all 0.2s;
   text-decoration: none;
 }
-ui-post-title a:hover {
+.ui-post-title a:hover {
   text-decoration: underline;
 }
 

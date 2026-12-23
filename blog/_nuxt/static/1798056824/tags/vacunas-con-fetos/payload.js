@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/tags/vacunas-con-fetos", {data:[{}],fetch:[],mutations:void 0});

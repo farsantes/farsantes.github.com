@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/tags/vacuna-covid-enfermedades", {data:[{}],fetch:[],mutations:void 0});

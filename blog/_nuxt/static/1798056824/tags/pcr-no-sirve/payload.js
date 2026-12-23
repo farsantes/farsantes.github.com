@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/tags/pcr-no-sirve", {data:[{}],fetch:[],mutations:void 0});

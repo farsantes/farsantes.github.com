@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/explicaciones/l0mcbu/covid-19,-un-arma-biologica", {data:[{}],fetch:[],mutations:void 0});

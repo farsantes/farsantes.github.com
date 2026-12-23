@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/explicaciones/mlxfhu/vacunas-y-autismo", {data:[{}],fetch:[],mutations:void 0});

@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/explicaciones/l0kdaz/bitcoin,-invento-de-la-elite", {data:[{}],fetch:[],mutations:void 0});

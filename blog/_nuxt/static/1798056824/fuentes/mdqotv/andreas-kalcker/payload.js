@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/fuentes/mdqotv/andreas-kalcker", {data:[{}],fetch:[],mutations:void 0});

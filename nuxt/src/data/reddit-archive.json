@@ -1,0 +1,302 @@
+{
+  "kztr30": {
+    "title": "Chemtrails",
+    "selftext": "# \n\nhttps://preview.redd.it/b8gvrcvemac61.jpg?width=940&amp;format=pjpg&amp;auto=webp&amp;s=19002e7c46012d57d5b046e65c5c9e1566ba8c49\n\n# Que es Chemtrail\n\nSignifica \"**Rastro Químico**\" y es la creencia de que las estelas tras las turbinas de los aviones contienen químicos de uso oculto.\n\n# Como sí puede un avión liberar una carga (química o no)\n\nPara liberar una carga los avios abren su compartimento de carga dejando **una sola estela**:\n\n[Avión descargando agua](https://preview.redd.it/kvv14dokmac61.jpg?width=1080&amp;format=pjpg&amp;auto=webp&amp;s=30787a334e9d887168874450656682ad04eb87c9)\n\n# Liberar combustible\n\nTambién existe la posiblidad de liberar combustible para reducir peso pero en estos casos es una sola estela por ala y las estelas **no coinciden** con la posición de las turbinas:\n\n[Avión liberando combustible](https://preview.redd.it/2s9o15wpmac61.jpg?width=320&amp;format=pjpg&amp;auto=webp&amp;s=17a0c64a790ce8f6f66dcf22d6063f8a5d74e80a)\n\n# Que sucede entonces?\n\n**Las alas de los aviones NO están construidas con conductos que vayan hasta las turbinas por donde poder expulsar químicos.**\n\nLas estelas de avión son áreas de **condensación** que se originan por detrás de los escapes de las turbinas y que forman cirros artificiales.\n\n&amp;#x200B;\n\n*Original:* [*https://farsantes.github.io/blog/explicaciones/kztr30/chemtrails*](https://farsantes.github.io/blog/explicaciones/kztr30/chemtrails)",
+    "created_utc": 1610972925,
+    "permalink": "/r/u_trollderiu/comments/kztr30/chemtrails/",
+    "comments": []
+  },
+  "l0kdaz": {
+    "title": "Bitcoin, invento de la élite?",
+    "selftext": "&amp;#x200B;\n\n[BItcoin](https://preview.redd.it/4iqgwi10pac61.jpg?width=1200&amp;format=pjpg&amp;auto=webp&amp;s=be11004b52b3bc6836a9653dfda914a7d6be6332)\n\n# Introducción. Dinero fiat:\n\nEl papel moneda (o billete) es un trozo de papel impreso por una entidad estatal que se encarga de regular la creación de nuevos billetes. Al imprimir nuevos billetes se busca un equilibrio entre aumentar la capacidad económica del estado y limitar la inflación de su moneda.\n\nLos bancos centrales estatales son quienes controlan el dinero. Es un gran poder que puede convertirse en una gran fragilidad. Un estado muy corrupto se beneficiará la emisión de moneda y el valor de la moneda se devaluará mas rápidamente.\n\n# Quien controla el Bitcoin?\n\nEl invento de las criptomonedas nace como oposición al paradigma anterior. En como crear una moneda de la que nadie sea dueño.\n\nPara lograr algo así se debían superar 4 grandes retos:\n\n1. Guardar toda la información de cada billetera pero sin que nadie pueda modificarla.\n2. Reconocer que una transferencia dentro de la red de billeteras es válida.\n3. Emitir moneda en el tiempo pero sin que nadie tenga el control.\n4. El código debe ser visible para todo el mundo.\n\n# 1. Información descentralizada\n\nDónde se guarda la información? En todas partes y en ningún sitio en particular.\n\nLas criptomonedas usan una tecnología llamada P2P, que ha sido muy usada en aplicaciones de descarga de contenido ilegal (películas, música, etc..) en donde el usuario que descarga el contenido se convierte también en un usuario que envía ese contenido a otros usuarios.\n\nPor lo tanto no existe un servidor central de donde se descarga la información, son los mismos usuarios que la reenvían.\n\nAsí pues, cualquier usuario que decide descargar el estado actual de la red de billeteras actual se convierte al mismo tiempo en un nodo de control y emisor de dicha información y la hace más fiable.\n\nSolo si alguien tuviese el control de 51% de los nodos podría intervenir en el contenido, y en ese caso saltarían todas las alarmas dado que todos los usuarios verían que su información era incoherente.\n\n# 2. Transferecias\n\nY si yo le digo a todo el mundo que una transferencia se realizó a mi cuenta me envió todos sus bitcoins?\n\nLa respuesta está en la cadena de bloques o **Blockchain**. Cada transferencia se encripta con la información de la transferencia y con la encriptación de la transferencia anterior. Cualquier cambio en dicha información modificaría el resultado de la encriptación y rompería la cadena de bloques al no coincidir con el siguiente bloque.\n\n# 3. Nueva emisión\n\nAquí es donde se cierra el ciclo. Como se emiten nuevos bitcoins? Minando.\n\nCada bloque encriptado de la cadena de bloques es mas complejo de desencriptar que el anterior. Lo que hace Bitcoin en el código es premiar a los usuarios que logran desencriptar un bloque a fuerza bruta liberando cierta cantidad de bitcoins.\n\nDe esta manera se logra seguir emitiendo nuevos bitcoins, muchas vecess a un precio similar al coste de recursos (electricidad etc..) para minarlo.\n\n# 4. Código abierto\n\nPor último, como sabemos que todo esto realmente funciona como nos dicen? Porque el código está ahí para que cualquiera pueda revisarlo.\n\n# Peligros que sí son reales con Bitcoin:\n\nCuando creas una billetera con tus bitcoins se genera una clave muy larga para identificarte como usuario.\n\n* Si pierdes la clave, pierdes tus Bitcoins.\n* Si alguien logra obtener esa clave, te pueden robar todos tus Bitcoins.\n\n&amp;#x200B;\n\n*Original:* [*https://farsantes.github.io/blog/explicaciones/l0kdaz/bitcoin,-invento-de-la-elite*](https://farsantes.github.io/blog/explicaciones/l0kdaz/bitcoin,-invento-de-la-elite)",
+    "created_utc": 1611064873,
+    "permalink": "/r/u_trollderiu/comments/l0kdaz/bitcoin_invento_de_la_élite/",
+    "comments": [
+      {
+        "data": {
+          "author": "Specific_Release_840",
+          "created_utc": 1620656911,
+          "body_html": "&lt;div class=\"md\"&gt;&lt;p&gt;Para especular sobre el futuro del bitcoin conviene dar un repaso a nuestra historia y de como se formó esa élite totopoderosa que hoy representa el 1% de la población mundial y dela cual depende nuestra economía. &lt;/p&gt;\n\n&lt;p&gt;Nada se mueve sin su control&lt;/p&gt;\n\n&lt;p&gt;&lt;a href=\"https://adversariometapolitico.wordpress.com/2021/05/07/china-y-la-mafia-de-la-usura-apellido-obligatorio/\"&gt;https://adversariometapolitico.wordpress.com/2021/05/07/china-y-la-mafia-de-la-usura-apellido-obligatorio/&lt;/a&gt;&lt;/p&gt;\n&lt;/div&gt;",
+          "replies": ""
+        }
+      }
+    ]
+  },
+  "l0kebv": {
+    "title": "MMS",
+    "selftext": "&amp;#x200B;\n\nhttps://preview.redd.it/0kmwd86eqac61.jpg?width=672&amp;format=pjpg&amp;auto=webp&amp;s=a6d732de64622fb86e4e4dab3e7cfe4cc969153b\n\n# Que es MMS:\n\nEl **MMS** son las siglas de **Solución Mineral Milagrosa** y existe la creencia de que es capaz de curar cualquier enfermedad vírica y su consumo se ha vuelto muy popular como tratamiento alternativo para el **COVID-19**.\n\n# De que está compuesto?\n\nEs una solución 28% de clorito de sodio **NaClO2** en agua destilada.\n\nEsta se mezcla con Ácido Clorhídrico **HCl** (conocido comunmente en España como salfumán) y reacciona de la siguiente manera:\n\n5**NaClO2&lt;** \\+ 4**HCl** \\-&gt; 5**NaCl** \\+ 4**ClO2** \\+ 2**H2O**\n\nCon ello obtenemos:\n\n* Agua **H2O** con Sal Común **NaCl**\n* Gas de Dióxido de Cloro **ClO2** diluido\n\n# Dióxido de cloro:\n\nEl Dióxido de Cloro es un gas que pertenece a la família de las moléculas **oxidantes con base en cloro** que se utilizan como desinfectantes y blanqueadores,\n\nSon **biocidas** que liberan átomos de oxígeno (oxígeno activo) que reaccionan con las estructuras moleculares orgánicas, destruyendo así funciones vitales de prácticamente cualquier organismo.\n\nLa ventaja del Dióxido de Cloro para potabilizar el agua es que su estado de gas se va liberando en el tiempo.\n\n# Efectos:\n\nEste tipo de quimicos se pueden ingerir en concentraciones bajas (como en el agua de grifo). A estas concentraciones las células pueden contrarrestar la oxidación de los átomos de oxígeno con sus capas protectoras de **antioxidantes**.\n\nIngerir concentraciones altas terminan por superar la respuesta antioxidante y alterando de forma irreversible las células.\n\nUna de las situaciones más comunes es cuando el oxígeno reacciona con el Hierro de la hemoglobina de los glóbulos rojos derivando en metahemoglobina, inhibiendo su capacidad de transportar oxigeno **O2**.\n\nhttps://preview.redd.it/6rugysgy5wr61.png?width=621&amp;format=png&amp;auto=webp&amp;s=afed3e58a76947b17e95338f59a7c8319f15d847\n\nLos síntomas más comunes de una intoxicación son el vómito y la diarrea.\n\nUna vez el dióxido de cloro reacciona, no deja ningún residuo y no es posible detectar el origen de la intoxicación.\n\n# Origen:\n\nQuien le dió el nombre de **MMS**  fué [Jim Humble](https://farsantes.github.io/blog/fuentes/l0kv3c/jim-humble) en 1996, aunque el Dióxido de Cloro ya se usaba desde 1945 para tratar agua potable como alternativa menos tóxica al Cloro **Cl**.\n\n&amp;#x200B;\n\n*Original:* [*https://farsantes.github.io/blog/explicaciones/l0kebv/mms*](https://farsantes.github.io/blog/explicaciones/l0kebv/mms)",
+    "created_utc": 1611064967,
+    "permalink": "/r/u_trollderiu/comments/l0kebv/mms/",
+    "comments": [
+      {
+        "data": {
+          "author": "Specific_Release_840",
+          "created_utc": 1618169620,
+          "body_html": "&lt;div class=\"md\"&gt;&lt;p&gt;Me planteo si la “lejía” es una idea tan descabellada 🤔&lt;/p&gt;\n\n&lt;p&gt;La lejía, que ya se usaba hace 5.000 años se elabora con agua y cenizas de madera. \nAdemás de actuar como desinfectante, evita plagas en los cultivos y le aporta los nutrientes derivados de la madera  de la que procede.&lt;/p&gt;\n\n&lt;p&gt;Al igual que el carbón vegetal, la ceniza se ha usado como remedio ancestral para un buen número de dolencias.\nHoy en día el carbón activado se vende en forma de cápsulas con mucho éxito.&lt;/p&gt;\n\n&lt;p&gt;Para hacer el MMS, se ha de activar la “lejía” con ácido cítrico (limón)\nDel mismo modo para hacer el carbón activado se ha de añadir al carbón ácido cítrico (limón)&lt;/p&gt;\n\n&lt;p&gt;Nota: la lejía tal como hoy la conocemos es un invento relativamente reciente&lt;/p&gt;\n&lt;/div&gt;",
+          "replies": {
+            "data": {
+              "children": [
+                {
+                  "data": {
+                    "author": "trollderiu",
+                    "created_utc": 1618220361,
+                    "body_html": "&lt;div class=\"md\"&gt;&lt;p&gt;La molécula de Hipoclorito de Sodio que hoy llamamos comunmente lejía (y otros oxidantes similares) están formadas por sodio &lt;strong&gt;Na&lt;/strong&gt;, cloro &lt;strong&gt;Cl&lt;/strong&gt; y oxígeno &lt;strong&gt;O&lt;/strong&gt;.&lt;/p&gt;\n\n&lt;p&gt;La ceniza de madera es principalmente carbono &lt;strong&gt;C&lt;/strong&gt;, por lo que químicamente no tienen nada que ver.&lt;/p&gt;\n\n&lt;p&gt;En la misma línea &amp;quot;activar&amp;quot; puede significar cosas totalmente diferentes dependiendo del contexto:&lt;/p&gt;\n\n&lt;ul&gt;\n&lt;li&gt;En el caso del &amp;quot;carbón activo&amp;quot; hace referencia a carbón muy poroso.&lt;/li&gt;\n&lt;li&gt;En el caso de &amp;quot;activar un elemento alcalino&amp;quot; hace referencia a reaccionar con un ácido un elemento con PH alto.&lt;/li&gt;\n&lt;/ul&gt;\n&lt;/div&gt;",
+                    "replies": ""
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  },
+  "l0khgi": {
+    "title": "Nieve de plástico?",
+    "selftext": "&amp;#x200B;\n\nhttps://preview.redd.it/p6oc7vekqac61.jpg?width=1008&amp;format=pjpg&amp;auto=webp&amp;s=2a5657acd71e06c3e2cb231aece1e8ce45082685\n\n# Que es?\n\nEs la creencia de que hay nieve que cae del cielo que está hecha de plástico.\n\n# En que se basa?\n\nEl experimento que se realiza es cojer una bola de nieve y quemarla con un mechero. La nieve no se derrite, se vuelve negra y huele mal.\n\n# Por qué ocurre?\n\nLa combustión del mechero deja impurezas que forman hollín (que normalmente terminaría en humo).\n\nLa nieve que está en contacto directo con la mecha no se derrite porque el cambio de temperatura es tan alto que se evapora (sublimación).\n\nEl resto de la nieve compacta no se derrite porque la nieve al igual que el agua tiene un calor específico muy elevado y toda la bola absorve el calor (de la misma forma que se puede encender una hoguera dentro de un iglú).\n\nSi en cambio pusiéramos la nieve en una cacerola y la calentáramos sí obtendríamos agua fácilmente.  \n\n\n&amp;#x200B;\n\n*Original:* [*https://farsantes.github.io/blog/explicaciones/l0khgi/nieve-de-plastico*](https://farsantes.github.io/blog/explicaciones/l0khgi/nieve-de-plastico)",
+    "created_utc": 1611065252,
+    "permalink": "/r/u_trollderiu/comments/l0khgi/nieve_de_plástico/",
+    "comments": []
+  },
+  "l0kjyv": {
+    "title": "El creador de los PCR dice que no sirven?",
+    "selftext": "&amp;#x200B;\n\n[Foto de Kary Mullis](https://preview.redd.it/q2c41wd7rac61.jpg?width=840&amp;format=pjpg&amp;auto=webp&amp;s=0d608a7e551f4a8c6d6851289fdde6f7de4f3756)\n\nEl inventor de los PCR fué **Kary Mullis** (1944 - 2019).\n\nLa afirmación sale de una entrevista de 1997 donde explicaba:\n\n\"\\[...\\] el VIH es como eso, todos estos tests están basados en cosas que son invisibles y los resultados son inferidos, en cierto modo. \\[el PCR\\] no te dice que estás enfermo, ni te dice que lo que ha resultado vaya a causarte algún daño.\"\n\nHabla específicamente de los PCR que se estaban usando para detectar el virus VIH.El PCR detectaba perfectamente el virus VIH, lo que se cuestionaba era si tener el VIH siempre derivaba en SIDA y viceversa.\n\n*Original:* [*https://farsantes.github.io/blog/explicaciones/l0kjyv/pcr,-dice-el-creador-que-no-sirven*](https://farsantes.github.io/blog/explicaciones/l0kjyv/pcr,-dice-el-creador-que-no-sirven)",
+    "created_utc": 1611065480,
+    "permalink": "/r/u_trollderiu/comments/l0kjyv/el_creador_de_los_pcr_dice_que_no_sirven/",
+    "comments": []
+  },
+  "l0klfx": {
+    "title": "La tierra es plana?",
+    "selftext": "&amp;#x200B;\n\nhttps://preview.redd.it/ki8882dnrac61.jpg?width=1280&amp;format=pjpg&amp;auto=webp&amp;s=dde2f76c044a77f40fce2073d91aa83e99d66ebb\n\nEl terraplanismo es la creencia que considera que el polo norte es el centro de una tierra plana.\n\n# Se sostiene?\n\nEste modelo presenta muchos problemas geométricos para el **hemisferio sur**. El mas fácil de entender es el **movimiento de las estrellas**.\n\nAl hacer una foto de larga exposición muestra como **las estrellas giran en torno al sur**, lo que es espacialmente imposible en un modelo de tierra plana.  \n\n\n&amp;#x200B;\n\n*Original:* [*https://farsantes.github.io/blog/explicaciones/l0klfx/es-la-tierra-plana*](https://farsantes.github.io/blog/explicaciones/l0klfx/es-la-tierra-plana)",
+    "created_utc": 1611065622,
+    "permalink": "/r/u_trollderiu/comments/l0klfx/la_tierra_es_plana/",
+    "comments": []
+  },
+  "l0knnj": {
+    "title": "Las vacunas se hacen con fetos?",
+    "selftext": "&amp;#x200B;\n\n[Foto de Stanley Plotkin](https://preview.redd.it/h63jdlqwrac61.jpg?width=1280&amp;format=pjpg&amp;auto=webp&amp;s=083f7f413bfce398f86f2dbfb11892e813bb9b7f)\n\n# Origen:\n\nEl origen de esta creencia viene de fragmentos de video de las declaraciones de Stanley Plotkin en una corte del USA.\n\nEn dichas declaraciones Stanley Plotkin afirma que hay vacunas que contienen celulas fetales.\n\nEs correcto, pero falta matizar que dichas celulas se obtienen de **cultivos** en laboratorio provenientes de únicamente **2 fetos**. Uno de 1962 en Suecia (WI-38) y el otro de 1966 en el Reino Unido (MRC-5).\n\n[youtube.com/embed/M3nnp9ZWAkk?start=746](https://www.youtube.com/embed/M3nnp9ZWAkk?start=746)\n\n# Bibliografía:\n\n[vacunasaep.org/profesionales/noticias/antivacunas-celulas-fetales](https://vacunasaep.org/profesionales/noticias/antivacunas-celulas-fetales)\n\n&amp;#x200B;\n\n*Original:* [*farsantes.github.io/blog/explicaciones/l0knnj/vacunas-se-hacen-con-fetos*](https://farsantes.github.io/blog/explicaciones/l0knnj/vacunas-se-hacen-con-fetos)",
+    "created_utc": 1611065825,
+    "permalink": "/r/u_trollderiu/comments/l0knnj/las_vacunas_se_hacen_con_fetos/",
+    "comments": []
+  },
+  "l0mcbu": {
+    "title": "Es el covid-19 un arma biológica?",
+    "selftext": "&amp;#x200B;\n\n[Genomas covid-19](https://preview.redd.it/ywedvd6n7bc61.png?width=690&amp;format=png&amp;auto=webp&amp;s=aab1e202dbbae04f887b4ae298e8d61da3de28af)\n\n# El virus existe?\n\nEl genoma se ha secuenciado cientos de veces desde laboratorios de decenas de países y existe una base de datos pública con las [secuencias](https://nextstrain.org/ncov/global) y su evolución en el tiempo.\n\n# El virus salió de un laboratorio?\n\nExisten tres evidencias en la secuencia del virus por las que se concluye que el virus no fué creado en un laboratorio:\n\n* No existe ningún sistema en el laboratorio para realizar algunos de los cambios encontrados.\n* Los cambios en la secuencia no siguen una lógica, la evidencia científica anterior diría que se está empeorando el virus.\n* Existe una correlación lógica de mutación natural.\n\nTodos los laboratorios que han secuenciado el genoma han llegado a la conclusión que el virus es de origen natural, indistintamente de la ideología de sus países.\n\n*Original:* [*https://farsantes.github.io/blog/explicaciones/l0mcbu/covid-19,-un-arma-biologica*](https://farsantes.github.io/blog/explicaciones/l0mcbu/covid-19,-un-arma-biologica)",
+    "created_utc": 1611070999,
+    "permalink": "/r/u_trollderiu/comments/l0mcbu/es_el_covid19_un_arma_biológica/",
+    "comments": [
+      {
+        "data": {
+          "author": "[deleted]",
+          "created_utc": 1618579355,
+          "body_html": "&lt;div class=\"md\"&gt;&lt;p&gt;[removed]&lt;/p&gt;\n&lt;/div&gt;",
+          "replies": ""
+        }
+      }
+    ]
+  },
+  "l0mknu": {
+    "title": "Llegó el hombre a la luna?",
+    "selftext": "[Foto de reflector laser](https://preview.redd.it/rf4oqugx9bc61.jpg?width=1200&amp;format=pjpg&amp;auto=webp&amp;s=2587b1bcb49a1c18ea3865092faf75a67fa798cb)\n\nExiste la creencia de que el hombre nunca ha pisado la luna y que los alunizajes son un montaje.\n\n# Como se puede probar?\n\nSiendo principios de 2021, se han colocado un total de 5 reflectores laser en la luna. Los primeros fueron colocados por las misiones espaciales no tripuladas \"Lunokhod\". Posteriormente las misiones tripuladas de los Apollo 11 y 14 también enviaron sus reflectores laser.\n\nEs posible realizar el experimento de enviar rafagas laser y recibirlos de vuelta. La luz del laser tarda unos 2.5 segundos en recorrer los \\~750.000 km de ida y vuelta.\n\nEl experimento lo han llevado a cabo individuos y universidades de todo el mundo.\n\n*Artículo original:* [*https://farsantes.github.io/blog/explicaciones/l0mknu/llego-el-hombre-a-la-luna*](https://farsantes.github.io/blog/explicaciones/l0mknu/llego-el-hombre-a-la-luna/)",
+    "created_utc": 1611071706,
+    "permalink": "/r/u_trollderiu/comments/l0mknu/llegó_el_hombre_a_la_luna/",
+    "comments": [
+      {
+        "data": {
+          "author": "Specific_Release_840",
+          "created_utc": 1618580515,
+          "body_html": "&lt;div class=\"md\"&gt;&lt;p&gt;Cosmonautas versus astronautas &lt;/p&gt;\n\n&lt;p&gt;&lt;a href=\"https://www.voltairenet.org/article212759.html\"&gt;https://www.voltairenet.org/article212759.html&lt;/a&gt;&lt;/p&gt;\n&lt;/div&gt;",
+          "replies": ""
+        }
+      }
+    ]
+  },
+  "mlxfhu": {
+    "title": "Vacunas y autismo",
+    "selftext": "# Vacunas y Autismo:\n\nExiste una corriente que vincula el aumento de los casos de autismo con las vacunas\n\n# Está aumentando el autismo?\n\nEl diagnóstico de autismo es muy reciente en la historia, se comenzaron a identificar en 1940.\n\nDesde la década de los 90 el aumento de de casos de autismo esta siendo inversamente proporcional con los casos de \"discapacidad intelectual\", siendo que hoy ya se diagnostican más casos de autismo que de discapacidad.\n\nEn  los últimos años con la mejora en los diagnósticos, en los paises del 1er mundo la suma entre casos de autismo y discapacidad intelectual se han estabilizado.\n\nPor lo tanto eso explica que no está aumentando el autismo, sino que está aumentand su diagnóstico.\n\n[Datos obtenidos de California](https://preview.redd.it/9lca09gkkpr61.png?width=3201&amp;format=png&amp;auto=webp&amp;s=3583cfac6bd01a7f69073704cdb9c1e4c8551446)",
+    "created_utc": 1617783439,
+    "permalink": "/r/u_trollderiu/comments/mlxfhu/vacunas_y_autismo/",
+    "comments": []
+  },
+  "mlxm5k": {
+    "title": "Bill Gates y el autismo en Vietnam",
+    "selftext": "https://preview.redd.it/mokfk17hdpr61.jpg?width=1280&amp;format=pjpg&amp;auto=webp&amp;s=d6d6180b1cb667217348d5744ca9046222c54775\n\nEl Dr. Anthony Phan ha relacionado la aparicion del autismo  en Vietnam con el programa de vacunación de Vietnam.\n\nSegún dice: no existía el autismo en 2000-2001, entonces Vietnam firmó con la OMS y el FMI, y entonces la Fundacion Gates introdujo el programa de vacunación en Vietnam y hubo un 300% más de autismo.\n\n# Cronología real:\n\n**1981**: La organización mundial de la Salud introduce en Vietnam el programa de vacunacion para: difteria, tétanos, tos ferina, poliomielitis, sarampión y tuberculosis.\n\n**2000**: Se crea la \"Bill &amp; Melinda Gates Foundation\" [https://www.gatesfoundation.org/about/committed-grants](https://www.gatesfoundation.org/about/committed-grants)\n\n**2019**: Única intervención por la fundación en el ámbito de la salud en Vietnam: \"*Mejorar el diagnóstico y el tratamiento de la encefalitis infantil en Vietnam mediante la implementación de secuenciación y análisis de próxima generación en un entorno hospitalario para identificar las causas virales específicas.\"*  [https://www.gatesfoundation.org/about/committed-grants/2019/05/opp1211860](https://www.gatesfoundation.org/about/committed-grants/2019/05/opp1211860)\n\n# Autismo en Vietnam\n\nLos datos obtenidos en sondeos de la población de Vietnam han sido los siguientes, y siguen un patrón lineal sin mostrar rastro de una intervención. [https://www.spectrumnews.org/news/large-survey-children-hints-true-autism-prevalence-vietnam/](https://www.spectrumnews.org/news/large-survey-children-hints-true-autism-prevalence-vietnam/)\n\n**2012**: 0.4%\n\n**2014**: 0.5%\n\n**2019**: 0.75%\n\n# Entonces están aumentando los casos de Autismo?\n\nPuedes ver más sobre la relación entre las Vacunas y el Autismo aquí: [Vacunas y Autismo](https://farsantes.github.io/blog/explicaciones/mlxfhu/vacunas-y-autismo)\n\n# Datos sin contexto:\n\nSegún Dr. Anthony Phan no existía el autismo en Vietnam y después subió un 300%. Si no existía el autismo un incremento de 300% seguiría siendo 0.",
+    "created_utc": 1617784332,
+    "permalink": "/r/u_trollderiu/comments/mlxm5k/bill_gates_y_el_autismo_en_vietnam/",
+    "comments": []
+  },
+  "mlyvwm": {
+    "title": "Mercurio en Vacunas",
+    "selftext": "&amp;#x200B;\n\nhttps://preview.redd.it/fb6lf3208qr61.png?width=220&amp;format=png&amp;auto=webp&amp;s=487656dbef5751ede7edbe078eea5412c52801f8\n\n# Tiomersal:\n\nExiste un compuesto de mercurio llamado Tiomersal que fue ampliamente usado como **fungicida** y **antibacteriano** en medicamentos.\n\nEn 1999 tras un examen de los alimentos y medicamentos que contienen mercurio, los Centros para el Control y Prevención de Enfermedades, y la Academia Americana de Pediatría, solicitaron a los fabricantes **eliminar el tiomersal de las vacunas** lo antes posible, **como medida cautelar**.\n\n# Actualmente:\n\n**El timerosal fue eliminado** de la mayoría de las vacunas y actualmente, **ninguna vacuna en la Unión Europea contiene tiomersal**.\n\nSin embargo esta medida **no refleja el consenso científico**, que establece que no existen evidencias de problemas de salud relacionados con el timerosal presente en las vacunas.\n\n# Controversias reacionadas:\n\n[Vacunas y Autismo](https://farsantes.github.io/blog/explicaciones/mlxfhu/vacunas-y-autismo)",
+    "created_utc": 1617790327,
+    "permalink": "/r/u_trollderiu/comments/mlyvwm/mercurio_en_vacunas/",
+    "comments": []
+  },
+  "mm1e94": {
+    "title": "Vacunas del covid-19 han provocado decenas de enfermedades?",
+    "selftext": "Se han publicado largos listados de enfermedades \"provocadas\" por algunas de las vacunas para el covid-19 basándose en datos obtenidos de la base de datos Europea: [adrreports.eu/en/background.html](http://www.adrreports.eu/en/background.html)\n\n# Que significan esos datos:\n\nAl administrar medicamentos nuevos como en el caso de las vacunas del covid-19, en Europa se recopila cualquier tipo de lesión o enfermedad que ocurra durante los siguientes dias estén o no relacionados para poder detectar culquier anomalía en los datos.\n\nSi tras vacunar a millones, 2 personas han fallecido por trastornos congénitos, queda claro que no hay una causalidad, sino que entra dentro de la estadística normal.\n\nLos datos obtenidos no tienen ningún valor si no se contrastan con el total de personas vacunados y el tiempo considerado, para compararlo con datos estadísticos anteriores.\n\n# Se ha detectado algún problema de Salud?\n\nSí, gracias a esta recopilación de información se ha detectado que la vacuna **AstraZeneca** provoca una situación biológica no observada hasta ahora que se estima que afecta a **1 de cada 100.000** personas provocando **trombos**. Si no se trata puede ser mortal. Varios países están valorando continuar con el uso de esta vacuna.",
+    "created_utc": 1617800020,
+    "permalink": "/r/u_trollderiu/comments/mm1e94/vacunas_del_covid19_han_provocado_decenas_de/",
+    "comments": []
+  },
+  "mmjz55": {
+    "title": "Mosquito dron",
+    "selftext": "&amp;#x200B;\n\n[Mosquito dron 2012](https://preview.redd.it/oc7073tbhvr61.jpg?width=634&amp;format=pjpg&amp;auto=webp&amp;s=a0bd92437fa945ef46122bc075b5c20e87e78a44)\n\nDesde 2012 se viene compartiendo esta imagen de un mosquito que es un dron de espionaje.\n\n# Realidad:\n\nLa realidad es que se trata de una imagen por ordenador utilizando el modelo 3D del artista **3D Liviu** [twitter.com/New3dSebastian](https://twitter.com/New3dSebastian) que se puede comprar en [free3d](https://free3d.com/3d-model/sci-fi-mosquito-robot-concept-1663.html)\n\nhttps://preview.redd.it/88ddsdu0ivr61.jpg?width=225&amp;format=pjpg&amp;auto=webp&amp;s=11702381bdbb15030ce223c9bbdda47a196b4fee\n\n# Verosimilitud:\n\nLa idea de un dron silencioso del tamaño de un mosquito es inverosímil. El problema de reducir el tamaño de los drones es que pierden fuerza y llega un punto en que no es posible contrarrestar el empuje del viento.\n\nEn la naturaleza esto también ocurre y por eso se puede auyentar a las moscas colocando un ventilador, evitando que puedan volar en ese lugar.\n\nUn dron del tamaño de un mosquito sería tremendamente difícil de desplazar de un lugar a otro ya que solo podría moverse por lugares donde no corriese nada de viento.\n\nSe han hecho experimentos con drones del tamaño de libélulas (insectos muchísimo más grandes) que no han tenido éxito.",
+    "created_utc": 1617856059,
+    "permalink": "/r/u_trollderiu/comments/mmjz55/mosquito_dron/",
+    "comments": []
+  },
+  "l0kpeb": {
+    "title": "Daniel Estulin",
+    "selftext": "&amp;#x200B;\n\n[Daniel Estulin](https://preview.redd.it/d0d347gltac61.jpg?width=1400&amp;format=pjpg&amp;auto=webp&amp;s=abc151d19e7465623b8b8d1ff98588ca29a108d4)\n\n# Estudios:\n\nDesconocido.\n\n# Profesión:\n\n* Agente de Contraespionaje de la inteligencia rusa (no demostrado)\n* Escritor\n\n# Declaraciones:\n\n* \"Criptomoneda es invento de la élite. Necesitan eliminar burbujas d manera organizada transferiendo $ a un modelo nuevo.  Muchos perderán todo\" [twitter.com/estulindaniel/status/918831038989729792](https://twitter.com/estulindaniel/status/918831038989729792)\n* \"\\[covid-19\\] es indudablemente una arma biológica\" [kontrainfo.com/daniel-estulin-coronavirus-es-la-excusa-para-desgravar-la-quiebra-economica-planetaria-estamos-presenciando-el-colapso-liberal-global-estulindaniel](https://kontrainfo.com/daniel-estulin-coronavirus-es-la-excusa-para-desgravar-la-quiebra-economica-planetaria-estamos-presenciando-el-colapso-liberal-global-estulindaniel/)\n\n# Explicaciones:\n\n[Por qué las criptomonedas no son manipulables](https://farsantes.github.io/blog/explicaciones/l0kdaz/bitcoin,-invento-de-la-elite)  \n[Por qué el covid-19 no es una arma biológica](https://farsantes.github.io/blog/explicaciones/l0mcbu/covid-19,-un-arma-biologica)\n\n&amp;#x200B;\n\n*Original:* [*https://farsantes.github.io/blog/fuentes/l0kpeb/daniel-estulin*](https://farsantes.github.io/blog/fuentes/l0kpeb/daniel-estulin)",
+    "created_utc": 1611065981,
+    "permalink": "/r/u_trollderiu/comments/l0kpeb/daniel_estulin/",
+    "comments": [
+      {
+        "data": {
+          "author": "Specific_Release_840",
+          "created_utc": 1618515515,
+          "body_html": "&lt;div class=\"md\"&gt;&lt;p&gt;&lt;a href=\"https://www.voltairenet.org/article212730.html\"&gt;https://www.voltairenet.org/article212730.html&lt;/a&gt;&lt;/p&gt;\n\n&lt;p&gt;Ahora empieza la fiesta de verdad, mientras nos mantenemos entretenidos con el circo covidiano&lt;/p&gt;\n&lt;/div&gt;",
+          "replies": {
+            "data": {
+              "children": [
+                {
+                  "data": {
+                    "author": "trollderiu",
+                    "created_utc": 1618546807,
+                    "body_html": "&lt;div class=\"md\"&gt;&lt;p&gt;Llevamos más de 1 año con el covid, ya se han creado vacunas, y por lo menos en Occidente para verano el covid va a dejar de ser la noticia.&lt;br/&gt;\nSi el covid tenía que servir como distracción llegan un poco tarde, recordemos que a principios de 2020 Irán estaba lanzando mislies contra bases de la OTAN y el covid lo que hizo fué congelar las tensiones.  &lt;/p&gt;\n\n&lt;p&gt;Aunque todo esto no tiene nada que ver con las afirmaciones falsas de Daniel Estulin.&lt;/p&gt;\n&lt;/div&gt;",
+                    "replies": ""
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  },
+  "l0ku8k": {
+    "title": "Javier Villamor",
+    "selftext": "&amp;#x200B;\n\n[Javier Villamor](https://preview.redd.it/ktec38v2uac61.jpg?width=747&amp;format=pjpg&amp;auto=webp&amp;s=918d8c5c76bed45a181c8b8bcf604f0e361c8466)\n\n# Declaraciones:\n\n* \"Han encontrado dos proteínas, en concreto la S y la E, que estaban al 100 % idénticas entre el coronavirus del mundo animal y el que está infectando a seres humanos. Los biólogos dicen que es imposible que esas proteínas estén exactamente al 100 % idénticas si no han sido tratadas en un laboratorio\"\n* “El 5G sale en China en septiembre u octubre de 2019. Dos meses después, surge la pandemia a nivel global” (Agosto 2020)  \n\n\n*Original:* [*https://farsantes.github.io/blog/fuentes/l0ku8k/javier-villamor*](https://farsantes.github.io/blog/fuentes/l0ku8k/javier-villamor)",
+    "created_utc": 1611066420,
+    "permalink": "/r/u_trollderiu/comments/l0ku8k/javier_villamor/",
+    "comments": []
+  },
+  "l0kv3c": {
+    "title": "Jim Humble",
+    "selftext": "&amp;#x200B;\n\nhttps://preview.redd.it/58oq1nb9uac61.jpg?width=400&amp;format=pjpg&amp;auto=webp&amp;s=8515c1a13d7dcae1e79de60db9065d50fa78f11b\n\n# Estudios:\n\nIngeniero de los estados unidos.\n\n# Profesión:\n\n'Descubrió' que el Dióxido de Cloro **ClO2** cura la malária mientras buscaba oro en Amércia del Sur en 1996.\n\n# Biografía:\n\nEx-miembro de la Iglesia de la Cienciología, fundó su propia religión y una iglesia llamada **Génesis II, Iglesia de Salud y Sanación**.\n\nAuto-proclamado Dios de mil millones de años que viene de la Galaxia Andrómeda.\n\n# Declaraciones:\n\n\"Me di cuenta de que encontré 'oro real' cuando descubrí MMS\"\n\n\"Y luego pedí que me pusieran en la parte de la marina espacial que velaba por la Tierra\"\n\n&amp;#x200B;\n\n*Original:* [*https://farsantes.github.io/blog/fuentes/l0kv3c/jim-humble/*](https://farsantes.github.io/blog/fuentes/l0kv3c/jim-humble/)",
+    "created_utc": 1611066493,
+    "permalink": "/r/u_trollderiu/comments/l0kv3c/jim_humble/",
+    "comments": []
+  },
+  "l0kvzz": {
+    "title": "Li-Meng Yan",
+    "selftext": "&amp;#x200B;\n\nhttps://preview.redd.it/sn7nymuiuac61.jpg?width=624&amp;format=pjpg&amp;auto=webp&amp;s=ca717fc73312427aa6a1647ff99983c64d009b2a\n\n# Estudios:\n\nOftalmología.\n\n# Profesión:\n\nInvestigación en virología e inmunología en la Universidad de Hong Kong (no demostrado, la Universidad niega que trabajara ahí).\n\n# Actualidad:\n\nActualmente vive y se esconde en los Estados Unidos.\n\n# Declaraciones:\n\n“El coronavirus es un arma biológica creada para atacar al ser humano”  \n\n\n*Original:* [*https://farsantes.github.io/blog/fuentes/l0kvzz/li-meng-yan*](https://farsantes.github.io/blog/fuentes/l0kvzz/li-meng-yan)",
+    "created_utc": 1611066573,
+    "permalink": "/r/u_trollderiu/comments/l0kvzz/limeng_yan/",
+    "comments": []
+  },
+  "l0kxsx": {
+    "title": "Josep Pàmies",
+    "selftext": "&amp;#x200B;\n\nhttps://preview.redd.it/71d327ryuac61.jpg?width=300&amp;format=pjpg&amp;auto=webp&amp;s=51e8b1eaf5e2bd49a0028db90f06a616667867d4\n\n# Estudios:\n\nNo tiene estudios superiores.\n\n# Profesión:\n\nRegenta una empresa familiar agrícola dedicada a la venta de alimentos de la que posee el 5%.\n\n# Declaraciones:\n\n* \"\\[Todos los fetos abortados\\] los aprovechan para hacer vacunas\" **13 Diciembre 2018** [elperiodico.com](https://elperiodico.com/es/videos/sociedad/declaraciones-josep-pamies-argumenta-hay/4511417.shtml)\n* \"Con eso \\[el **MMS**\\] se soluciona en pocos días un **coronavirus**, un **ébola** en tres días o una **malaria** en horas” **1 Febrero 2020** [redaccionmedica.com](https://redaccionmedica.com/secciones/sanidad-hoy/paimes-intenta-sacar-tajada-del-coronavirus-el-mms-lo-cura-en-dias--9382)\n\n# Explicaciones:\n\n[Por qué no se necesitan fetos para hacer vacunas](https://farsantes.github.io/blog/explicaciones/l0knnj/vacunas-se-hacen-con-fetos)  \n[Por qué el MMS es tóxico](https://farsantes.github.io/blog/explicaciones/l0kebv/mms)\n\n&amp;#x200B;\n\n*Original:* [*https://farsantes.github.io/blog/fuentes/l0kxsx/josep-pamies*](https://farsantes.github.io/blog/fuentes/l0kxsx/josep-pamies)",
+    "created_utc": 1611066734,
+    "permalink": "/r/u_trollderiu/comments/l0kxsx/josep_pàmies/",
+    "comments": []
+  },
+  "l0kybl": {
+    "title": "Rashid Buttar",
+    "selftext": "&amp;#x200B;\n\n[Rashid Buttar](https://preview.redd.it/kbri2315vac61.jpg?width=400&amp;format=pjpg&amp;auto=webp&amp;s=a0c120f7b3028328c2da3d7229f8e67b33ee0886)\n\n# Declaraciones:\n\n* \"El SARS-CoV-2 se creó en un laboratorio chino con el auspicio de la Organización Mundial de la Salud\"\n\n# Explicaciones:\n\n[Por qué el covid-19 no se creó en un laboratorio](https://farsantes.github.io/blog/explicaciones/l0mcbu/covid-19,-un-arma-biologica)\n\n&amp;#x200B;\n\n*Original:* [*https://farsantes.github.io/blog/fuentes/l0kybl/rashid-buttar*](https://farsantes.github.io/blog/fuentes/l0kybl/rashid-buttar)",
+    "created_utc": 1611066782,
+    "permalink": "/r/u_trollderiu/comments/l0kybl/rashid_buttar/",
+    "comments": []
+  },
+  "l0kz4x": {
+    "title": "Ricardo Delgado Martin (La Quinta Columna TV5)",
+    "selftext": "&amp;#x200B;\n\nhttps://preview.redd.it/lth3k5lbvac61.png?width=678&amp;format=png&amp;auto=webp&amp;s=e3c0007f57ac33cd42fefaf1ce95eca969c48118\n\n# Estudios:\n\nPostgrado **Biología sanitaria, microbiología clínica, epidemiología e Inmunología** de la universidad online \"Euroinnova Business School\", una universidad de Granada basada en USA.\n\nNo solo la universidad es de dudosa calidad: economiadigital.es/directivos-y-empresas/el-lucrativo-negocio-de-los-master-on-line-1-000-euros-por-folletos-genericos-copiados-de-internet\\_165450\\_102.html\n\nEl título carece de validez académica porque no tiene ni grado ni licenciatura universitaria.\n\n# Actividad:\n\nTiene un canal de youtube llamado \"La quinta columna\". En su canal habla de temas como:\n\n* Conspiración conjunta del **5g** con la vacuna del **covid**",
+    "created_utc": 1611066851,
+    "permalink": "/r/u_trollderiu/comments/l0kz4x/ricardo_delgado_martin_la_quinta_columna_tv5/",
+    "comments": []
+  },
+  "l0l8z8": {
+    "title": "Chinda Brandolino",
+    "selftext": "&amp;#x200B;\n\nhttps://preview.redd.it/z1kn57jxxac61.jpg?width=400&amp;format=pjpg&amp;auto=webp&amp;s=fa568dbdd267a3a5cc987ae6692253bd9d77bd9b\n\n# Quien és?\n\nLíder pro-vida en Argentina\n\n# Declaraciones:\n\n* \"Los fetos abortados se utilizan para elaborar las vacunas triples virales\"\n* \"Esto no es una vacuna, es una sustancia transgénica: modifica para siempre los genes de quien la recibe\"\n* \"Esterilizará a los varones y provocará la muerte o dejará secuelas neurológicas en quienes las reciban\"  \n\n\n*Original:* [*https://farsantes.github.io/blog/fuentes/l0l8z8/chinda-brandolino*](https://farsantes.github.io/blog/fuentes/l0l8z8/chinda-brandolino)",
+    "created_utc": 1611067715,
+    "permalink": "/r/u_trollderiu/comments/l0l8z8/chinda_brandolino/",
+    "comments": []
+  },
+  "m4t9ru": {
+    "title": "John Magufuli",
+    "selftext": "# \n\n[John Magufuli](https://preview.redd.it/618vzjxp7zm61.jpg?width=860&amp;format=pjpg&amp;auto=webp&amp;s=ff309d131400c8f1ecee0a4fb04e18cea5fd3e80)\n\n# Bio:\n\n* Diplomado en Ciencias de la Educación, con especialización en Química, Matemáticas y Educación. **1981 - 1988**\n* Químico Industrial **1989 - 1995**\n* Político **1995 -**\n* Presidente de Tanzania **2015 -**\n* En **Octubre de 2020** es reelegido para extender su presidencia hasta 2025 para un segundo mandato. (*La elección se vio empañada por acusaciones de arrestos de candidatos y manifestantes, restricciones a los agentes de los partidos políticos para acceder a los colegios electorales, votaciones múltiples, pre-marcación de las papeletas y bloqueo generalizado de las redes sociales.)*\n\n# Declaraciones:\n\n* \"No permitamos que el diablo a través del coronavirus nos destruya, ya que podemos olvidarnos de adorar a Dios. Este es el momento adecuado para que derrotemos al diablo.\" **25 Marzo 2020** ([https://youtu.be/7r8T0Wx4sQI](https://youtu.be/7r8T0Wx4sQI))\n* \"Tomamos muestras en cabras, ovejas, papayas, aceite de coche y otras cosas y las llevamos al laboratorio sin que supieran. \\[...\\] Tomamos la muestra de una papaya, la llamamos Elizabeth Ane, 26 años, sexo femenino. El resultado de la papaya salió positivo.\"  **4 Mayo 2020** ([https://www.youtube.com/watch?v=9WBAFQedumk&amp;ab\\_channel=WODEMAYA](https://www.youtube.com/watch?v=9WBAFQedumk&amp;ab_channel=WODEMAYA))\n* \"No dependáis de las mascarillas.\"  **27 Mayo 2020** ([https://www.youtube.com/watch?v=E53qo2V8wOQ&amp;ab\\_channel=SwitchTVNews](https://www.youtube.com/watch?v=E53qo2V8wOQ&amp;ab_channel=SwitchTVNews))\n* \"En realidad dios ha respondido a nuestras oraciones, el número de pacientes infectados está disminuyendo\" **8 Junio 2020** ([https://youtu.be/Lu\\_yqgVxsm8](https://youtu.be/Lu_yqgVxsm8))\n* \"Nunca dije que no debierais usar una mascarilla. Permítanme decirles, hay algunas mascarillas buenas y otras no, esa es la verdad. Algunas de las mascarillas importadas causan problemas de salud. Soy vuestro líder, me han proporcionado mucha información y debo decirles la verdad. Si deben usar una mascarilla, use las fabricadas por su propio país, por nuestro ministerio de salud. Si no puedes permitirte una hazte tu propia mascarilla. Digo esto porque soy uno de vosotros. Lo sé,Sé que esto es la guerra.\" **22 Febrero 2021** [https://www.youtube.com/watch?v=XdOvxVGp\\_zc&amp;ab\\_channel=africanews](https://www.youtube.com/watch?v=XdOvxVGp_zc&amp;ab_channel=africanews)\n\n*Original:* [*https://farsantes.github.io/blog/fuentes/m4t9ru/john-magufuli-(presidente-de-tanzania)*](https://farsantes.github.io/blog/fuentes/m4t9ru/john-magufuli-(presidente-de-tanzania))",
+    "created_utc": 1615719899,
+    "permalink": "/r/u_trollderiu/comments/m4t9ru/john_magufuli/",
+    "comments": []
+  },
+  "mdqotv": {
+    "title": "Andreas Kalcker",
+    "selftext": "&amp;#x200B;\n\nhttps://preview.redd.it/xr965y6h1ep61.jpg?width=225&amp;format=pjpg&amp;auto=webp&amp;s=6a70e53763308e117aef7b7142256ee9272e2efb\n\n# Estudios:\n\nDoctorado en **Medicina Alternativa y Biofísica Natural** de la universidad \"Open University of Advanced Sciences\" (ouas.org), una universidad de Barcelona con sede en Florida. Los títulos que otorga esta universidad no tienen validez en ningún país.\n\n# Declaraciones:\n\n* \"El dióxido de cloro \\[...\\] oxigenando la sangre\" **18 Abril 2020** [https://lbry.tv/@Kalcker:7/Porque-ClO2-funciona-para-Covid-19:a](https://lbry.tv/@Kalcker:7/Porque-ClO2-funciona-para-Covid-19:a)\n\n# Explicaciones:\n\n[Por qué el MMS es tóxico y no oxigena la sangre](https://farsantes.github.io/blog/explicaciones/l0kebv/mms) \n\n&amp;#x200B;\n\n*Original:* [*https://farsantes.github.io/blog/fuentes/l0l2iv/andreas-kalcker*](https://farsantes.github.io/blog/fuentes/l0l2iv/andreas-kalcker)",
+    "created_utc": 1616771276,
+    "permalink": "/r/u_trollderiu/comments/mdqotv/andreas_kalcker/",
+    "comments": []
+  },
+  "mhvqzr": {
+    "title": "Vernon Coleman",
+    "selftext": "# \n\nhttps://preview.redd.it/nze2xgy27kq61.jpg?width=194&amp;format=pjpg&amp;auto=webp&amp;s=e60301ec802239aa28515fa61ed966cd2edc517e\n\n# Estudios:\n\nCarrera de Medicina  \nHa sido nombrado profesor honorario por la International Open University con sede en Sri Lanka.\n\n# Declaraciones\n\n* \"Las vacunas Covid-19 son armas de destrucción masiva y podrían acabar con la raza humana\"  **13 Marzo 2021** [https://vernoncoleman.org/videos/covid-19-vaccines-are-weapons-mass-destruction-and-could-wipe-out-human-race](https://vernoncoleman.org/videos/covid-19-vaccines-are-weapons-mass-destruction-and-could-wipe-out-human-race)\n* \"han tenido la intención de matar entre el 90% y el 95% de la población mundial. \\[...\\] demasiado tarde para salvar a muchos de los que han recibido la vacuna.\" **13 Marzo 2021** [https://vernoncoleman.org/videos/covid-19-vaccines-are-weapons-mass-destruction-and-could-wipe-out-human-race](https://vernoncoleman.org/videos/covid-19-vaccines-are-weapons-mass-destruction-and-could-wipe-out-human-race)",
+    "created_utc": 1617285106,
+    "permalink": "/r/u_trollderiu/comments/mhvqzr/vernon_coleman/",
+    "comments": [
+      {
+        "data": {
+          "author": "Specific_Release_840",
+          "created_utc": 1620851431,
+          "body_html": "&lt;div class=\"md\"&gt;&lt;p&gt;Cada vez son mas las voces que con mucha valentía se alzan contra la doctrina oficial,  transmitida hasta la saciedad por lo medios de comunicación y que no permite controversia científica. Conviene escucharlas y empezar a utilizar la propia capacidad de razonamiento y no permitir que el miedo atrofie nuestras neuronas. Ahí dejo este enlace &lt;/p&gt;\n\n&lt;p&gt;&lt;a href=\"https://www.youtube.com/watch?v=l7CH19hxqOY\"&gt;https://www.youtube.com/watch?v=l7CH19hxqOY&lt;/a&gt;&lt;/p&gt;\n&lt;/div&gt;",
+          "replies": ""
+        }
+      },
+      {
+        "data": {
+          "author": "Specific_Release_840",
+          "created_utc": 1621068814,
+          "body_html": "&lt;div class=\"md\"&gt;&lt;p&gt;El Nuevo Orden Mundial analizado por un economista cristiano.&lt;/p&gt;\n\n&lt;p&gt;Puede ayudar a entender de cómo ese 1% pretende , a tavés de la cultura de la muerte, someter  al resto de la población mundial &lt;/p&gt;\n\n&lt;p&gt;&lt;a href=\"https://www.youtube.com/watch?v=oYEyAJT4mpY\"&gt;https://www.youtube.com/watch?v=oYEyAJT4mpY&lt;/a&gt;&lt;/p&gt;\n&lt;/div&gt;",
+          "replies": ""
+        }
+      }
+    ]
+  },
+  "mj60g0": {
+    "title": "Marije Berkelaar",
+    "selftext": "https://preview.redd.it/8hjt9c9mixq61.jpg?width=524&amp;format=pjpg&amp;auto=webp&amp;s=0a8d8f322c54bb7c87af8332d8e10674fb9401a4\n\n# Estudios:\n\nLicenciatura en Psicología social en University of Utrecht. **2005 - 2008**  \nLicenciatura en Medicina en la Vrije Universiteit de Amsterdam. **2008 - 2014**  \nMédico general en formación. **2015 - Junio 2019**\n\n# Profesión:\n\nSe autodefine como \"Especialista en salud dōTERRA\",  una multinacional de marketing multinivel de aceites esenciales. [https://www.mydoterra.com/marije](https://www.mydoterra.com/marije/#/)\n\nUno de los productos más vendidos de dōTERRA supuestamente mejora el sistema inmune y respiratorio al ser ingerido, aunque también sirve para limpiar superficies y como energizante [https://www.doterra.com/ES/es/p/on-guard-oil](https://www.doterra.com/ES/es/p/on-guard-oil)\n\n# Declaraciones:\n\n* \"Están ocurriendo cosas realmente serias en el mundo, \\[...\\] dominación, control, dictadura, y todo se está haciendo bajo la tapadera de un virus\" **1 Octubre 2020** [https://www.youtube.com/watch?v=4hjlM1lCnCU](https://www.youtube.com/watch?v=4hjlM1lCnCU&amp;ab_channel=PuurMarije)\n* \"Necesitamos elevar nuestra frequencia juntos\" **1 Octubre 2020** [https://www.youtube.com/watch?v=4hjlM1lCnCU](https://www.youtube.com/watch?v=4hjlM1lCnCU&amp;ab_channel=PuurMarije)",
+    "created_utc": 1617445889,
+    "permalink": "/r/u_trollderiu/comments/mj60g0/marije_berkelaar/",
+    "comments": []
+  },
+  "mlxukg": {
+    "title": "Dr. Anthony Phan",
+    "selftext": "&amp;#x200B;\n\nhttps://preview.redd.it/cba1a9cmqpr61.jpg?width=1280&amp;format=pjpg&amp;auto=webp&amp;s=78e97097874ae9fe1df2d30aef0ad7b6ff83bcfc\n\n# Declaraciones:\n\n* \"Bill Gates y la Fundación Gates introdujeron el programa de vacunación en Vietnam y Vietnam tuvo más de 300% de autismo.\" **Abril 2020** [youtube.com/watch?v=dnOW4gBbKfE](https://www.youtube.com/watch?v=dnOW4gBbKfE)\n\n# Explicaciones:\n\n[Por qué la funcación Gates no es la causa del autismo en Vietnam](https://farsantes.github.io/blog/explicaciones/mlxm5k/bill-gates-y-el-autismo-en-vietnam)",
+    "created_utc": 1617785483,
+    "permalink": "/r/u_trollderiu/comments/mlxukg/dr_anthony_phan/",
+    "comments": []
+  },
+  "mm4q0g": {
+    "title": "Steven Hotze",
+    "selftext": "# Trabajo:\n\nFundador de la cadena de \"Centros de salud y bienestar Hotze\"  [hotzehwc.com](https://www.hotzehwc.com/)\n\nFundador del \"Centro de libertad para dios y la patria\" **Agosto 2020** [https://libertycgc.com/](https://libertycgc.com/)\n\n# Declaraciones:\n\n* \\[Las píldoras anticonceptivas previenen\\] \"la producción de hormonas y feromonas femeninas biológicamente idénticas en las mujeres, haciéndolas menos atractivas para los hombres\" **21 Julio 2005** [houstonpress.com/news/doctor-nice-6587546](https://www.houstonpress.com/news/doctor-nice-6587546)\n* \"Cuando los hombres pierden los testículos a causa de una enfermedad o lesión, tienen dificultades para leer un mapa, resolver problemas matemáticos y tomar decisiones\" **21 Julio 2005** [houstonpress.com/news/doctor-nice-6587546](https://www.houstonpress.com/news/doctor-nice-6587546)\n* \"Quiero asegurarme de que tenga a la Guardia Nacional aquí abajo y que tengan la orden de disparar a matar si alguno de estos hijos de puta comienza a provocar disturbios como lo han hecho en Dallas, comienza a derribar negocios, dispara para matar a la gente. hijo de puta. Esa es la única forma de restaurar el orden. Mátalos. Gracias.\" (días posteriores al asesinato de George Floyd) **6 de Junio 2020** [https://www.texastribune.org/2020/07/03/steve-hotze-texas-greg-abbott-rioters/](https://www.texastribune.org/2020/07/03/steve-hotze-texas-greg-abbott-rioters/)\n* \"El estado profundo podría haber sido el que orquestó todo este problema viral con el virus.\" [mediamatters.org/voter-fraud-and-suppression/texas-organization-connected-alleged-assault-over-imaginary-voter-fraud](https://www.mediamatters.org/voter-fraud-and-suppression/texas-organization-connected-alleged-assault-over-imaginary-voter-fraud)\n* \\[La vacuna de ARNm\\] \"No proporciona inmunidad ni previene la propagación de la enfermedad\" **26 Febrero 2012** [hotzehwc.com/2021/02/dr-hotze-on-the-dangers-of-the-covid-19-vaccine](https://www.hotzehwc.com/2021/02/dr-hotze-on-the-dangers-of-the-covid-19-vaccine/)",
+    "created_utc": 1617809518,
+    "permalink": "/r/u_trollderiu/comments/mm4q0g/steven_hotze/",
+    "comments": [
+      {
+        "data": {
+          "author": "Specific_Release_840",
+          "created_utc": 1621034730,
+          "body_html": "&lt;div class=\"md\"&gt;&lt;p&gt;&amp;quot;Cuando una mentira puede crear billones de dólares y es enseñada a cada siguiente generación como un hecho, es un asunto bastante serio; es más, es un acto revolucionario confrontarla&amp;quot;&lt;/p&gt;\n\n&lt;p&gt;&lt;a href=\"https://www.awakingproject.com/informacion-secreta-de-louis-pasteur/\"&gt;https://www.awakingproject.com/informacion-secreta-de-louis-pasteur/&lt;/a&gt;&lt;/p&gt;\n&lt;/div&gt;",
+          "replies": ""
+        }
+      }
+    ]
+  },
+  "l0ktb0": {
+    "title": "Guardacielos.org",
+    "selftext": "&amp;#x200B;\n\n[Guardacielos](https://preview.redd.it/ajc1ardttac61.png?width=940&amp;format=png&amp;auto=webp&amp;s=fb3cdc105a0ff9bbfa7e0eab680392b4e976f3ac)\n\nLa Plataforma Cívica Guardacielos está formada por ciudadanos de a pié que comparten un mismo sentir: es hora de pasar a la acción para poner fin al horror de las fumigaciones aéreas clandestinas en España.",
+    "created_utc": 1611066331,
+    "permalink": "/r/u_trollderiu/comments/l0ktb0/guardacielosorg/",
+    "comments": []
+  }
+}

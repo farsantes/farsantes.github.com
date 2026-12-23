@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/fuentes/l0kz4x/ricardo-delgado-martin-(la-quinta-columna-tv5)", {data:[{}],fetch:[],mutations:void 0});

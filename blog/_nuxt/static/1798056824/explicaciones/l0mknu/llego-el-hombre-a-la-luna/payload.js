@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/explicaciones/l0mknu/llego-el-hombre-a-la-luna", {data:[{}],fetch:[],mutations:void 0});

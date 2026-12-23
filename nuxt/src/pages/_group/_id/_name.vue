@@ -5,7 +5,7 @@
 
     <h1 style="font-size: 26px" itemprop="headline">{{ title }}</h1>
 
-    <div class="ui-post-meta ui-post-tag" itemprop="keywords">
+    <div v-if="tags.length" class="ui-post-meta ui-post-tag" itemprop="keywords">
       <v-icon small>mdi-tag-outline</v-icon>
       <router-link
         v-for="tag in tags"
@@ -17,21 +17,35 @@
       </router-link>
     </div>
 
-    <div itemprop="articleBody" style="text-align: justify" v-html="markdown" />
+    <div v-if="markdown" itemprop="articleBody" style="text-align: justify" v-html="markdown" />
+    <div v-else-if="post" itemprop="articleBody" style="margin: 16px 0; color: grey">
+      <p v-if="post.description">{{ post.description }}</p>
+      <p v-if="post.audience">Audiencia: {{ post.audience }}</p>
+      <p>
+        Este contenido aún no está archivado en local.
+        <a v-if="id" :href="'https://reddit.com/' + id" target="_blank" rel="noopener">
+          Ver publicación original en Reddit
+        </a>
+      </p>
+    </div>
 
     <div style="overflow: hidden">
       <Share style="float: right" />
     </div>
 
-    <div v-if="'tag' != group">
+    <div v-if="'tag' != group && id">
       <v-divider />
 
-      <div
-        class="primary--text"
-        style="margin: 5px; text-decoration: underline"
-        @click="openReddit"
-      >
-        Responder en Reddit
+      <div style="margin: 5px">
+        <a
+          class="primary--text"
+          style="text-decoration: underline"
+          :href="'https://reddit.com/' + id"
+          target="_blank"
+          rel="noopener"
+        >
+          Responder en Reddit
+        </a>
       </div>
 
       <div v-for="(comment, i) in redditComments" :key="i" class="comment">
@@ -43,7 +57,6 @@
 
 <script lang="ts">
 import { MetaInfo } from "vue-meta";
-import axios from "axios";
 import MarkdownIt from "markdown-it";
 import Vue from "@/libraries/vue";
 
@@ -51,36 +64,27 @@ import Share from "@/components/Share.vue";
 import Comment from "@/components/Comment.vue";
 
 import postsStore from "@/store/posts";
+import redditArchive from "@/data/reddit-archive.json";
+
+interface ArchivedPost {
+  title: string;
+  selftext: string;
+  created_utc: number;
+  permalink: string;
+  comments: any[];
+}
+
+function getArchivedPost(id: string): ArchivedPost | null {
+  if (!id) return null;
+  const archive = redditArchive as Record<string, ArchivedPost>;
+  return archive[id] || null;
+}
 
 export default Vue.extend({
   name: "Index",
   components: {
     Share,
     Comment,
-  },
-  async asyncData({ params }) {
-    if (!params.id) return;
-
-    try {
-      const articleReq = `https://api.reddit.com/comments/${params.id}`;
-      console.log("articleReq", articleReq);
-
-      const articleResponse = await axios.get(articleReq);
-      const reddit = articleResponse && articleResponse.data;
-
-      return { reddit };
-    } catch (e) {
-      console.log("e", e);
-      return { e };
-    }
-  },
-  data() {
-    const data = {
-      reddit: null as any | null,
-      asyncReddit: null as any | null,
-      comments: [],
-    };
-    return data as typeof data & {};
   },
   computed: {
     group(): string {
@@ -98,17 +102,12 @@ export default Vue.extend({
       const id = this.id;
       return posts && posts.find((e) => e.id == id);
     },
-    redditPost(): any {
-      const reddit = this.asyncReddit || this.reddit;
-      const post = reddit && reddit[0];
-      if (!post || !post.data.children[0]) return;
-      return post.data.children[0].data;
+    archivedPost(): ArchivedPost | null {
+      return getArchivedPost(this.id);
     },
-    redditComments(): any {
-      const reddit = this.asyncReddit || this.reddit;
-      const post = reddit && reddit[1];
-      if (!post) return;
-      return post.data.children;
+    redditComments(): any[] {
+      const archived = this.archivedPost;
+      return (archived && archived.comments) || [];
     },
     image(): string {
       const post = this.post;
@@ -120,57 +119,34 @@ export default Vue.extend({
     },
     title(): string {
       const post = this.post;
-      const redditPost = this.redditPost;
+      const archived = this.archivedPost;
 
-      if (redditPost && redditPost.title) return redditPost.title;
+      if (archived && archived.title) return archived.title;
       return (post && post.name) || "";
     },
     markdown(): string {
-      const redditPost = this.redditPost;
-      if (!redditPost) return "";
+      const archived = this.archivedPost;
+      if (!archived || !archived.selftext) return "";
 
-      let selftext = redditPost.selftext;
-      if (!selftext) return "";
-
+      let selftext = archived.selftext;
       selftext = selftext.replace(/&amp;#x200B;/g, "");
 
       selftext = selftext.replace(
-        /\[([^\]]+[^\n]+\.jpg|\.jpeg|\.png|\.svg[^\n]*)/g,
-        "![$1"
+        /(!?)\[([^\]]*)\]\((https?:\/\/[^\s)]+\.(?:jpg|jpeg|png|svg)[^\s)]*)\)/gim,
+        "![$2]($3)"
       );
 
       const replacePattern = /(^| )([a-zA-Z0-9\:\/\.\-\_]+(\.jpg|\.jpeg|\.png|\.svg).*)( |$)/gim;
       selftext = selftext.replace(replacePattern, "$1![]($2)$4");
 
-      // console.log("selftext", selftext);
-
       const md = new MarkdownIt();
-      const html = md.render(selftext);
-
-      // console.log("html", html);
-      return html;
+      return md.render(selftext);
     },
     link(): string {
       const group = this.group;
       const post = this.post;
       if (!post || !group) return "";
       return postsStore.postLink(post, group);
-    },
-  },
-  async mounted() {
-    const id = this.id;
-    const articleReq = `https://api.reddit.com/comments/${id}`;
-    const articleResponse = await axios.get(articleReq);
-    const asyncReddit = articleResponse && articleResponse.data;
-    if (asyncReddit) this.asyncReddit = asyncReddit;
-  },
-  methods: {
-    decode,
-    parseDate,
-    openReddit() {
-      const id = this.id;
-      if (!id) return "";
-      window.open("https://reddit.com/" + id);
     },
   },
   head(): MetaInfo {
@@ -184,7 +160,7 @@ export default Vue.extend({
       link: [
         {
           rel: "canonical",
-          href: "https://farsantes.github.io/" + link,
+          href: "https://farsantes.github.io/blog" + link,
         },
       ],
       meta: [
@@ -207,34 +183,6 @@ export default Vue.extend({
     };
   },
 });
-
-export function decode(html: string): string {
-  if (!html) return "";
-  if ("undefined" == typeof document) return "";
-  const txt = document.createElement("textarea");
-  txt.innerHTML = html;
-  return txt.value;
-}
-
-export function parseDate(unix: number): string {
-  const now = new Date().getTime() / 1000;
-
-  if (!unix || unix > now) return "";
-
-  const seconds = now - unix;
-  const minutes = Math.floor(seconds / 60);
-  const hours = Math.floor(minutes / 60);
-  const days = Math.floor(hours / 24);
-
-  if (days === 1) return "1 day ago";
-  if (days > 0) return days + " days ago";
-  if (hours === 1) return "1 hour ago";
-  if (hours > 0) return hours + " hours ago";
-  if (minutes === 1) return "1 minute ago";
-  if (minutes > 0) return minutes + " minutes ago";
-
-  return "a few seconds ago";
-}
 </script>
 
 <style>

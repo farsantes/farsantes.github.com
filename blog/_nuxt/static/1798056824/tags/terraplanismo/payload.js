@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/tags/terraplanismo", {data:[{}],fetch:[],mutations:void 0});

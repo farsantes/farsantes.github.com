@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/fuentes/l0kybl/rashid-buttar", {data:[{}],fetch:[],mutations:void 0});

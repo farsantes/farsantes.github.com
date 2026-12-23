@@ -92,7 +92,11 @@ export default Vue.extend({
     replies() {
       const comment = this.comment;
       return (
-        (comment && comment.replies && comment.replies.data.children) || ""
+        (comment &&
+          comment.replies &&
+          comment.replies.data &&
+          comment.replies.data.children) ||
+        []
       );
     },
   },
@@ -100,7 +104,14 @@ export default Vue.extend({
 
 export function decode(html: string): string {
   if (!html) return "";
-  if ("undefined" == typeof document) return "";
+  if ("undefined" == typeof document) {
+    return html
+      .replace(/&lt;/g, "<")
+      .replace(/&gt;/g, ">")
+      .replace(/&quot;/g, '"')
+      .replace(/&#39;/g, "'")
+      .replace(/&amp;/g, "&");
+  }
   const txt = document.createElement("textarea");
   txt.innerHTML = html;
   return txt.value;

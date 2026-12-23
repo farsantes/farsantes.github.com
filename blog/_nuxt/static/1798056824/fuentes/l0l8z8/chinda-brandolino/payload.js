@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/fuentes/l0l8z8/chinda-brandolino", {data:[{}],fetch:[],mutations:void 0});

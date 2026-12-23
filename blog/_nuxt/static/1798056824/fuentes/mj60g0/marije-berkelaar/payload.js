@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/fuentes/mj60g0/marije-berkelaar", {data:[{}],fetch:[],mutations:void 0});

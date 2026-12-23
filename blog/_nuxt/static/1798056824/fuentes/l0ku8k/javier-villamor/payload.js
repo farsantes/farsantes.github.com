@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/fuentes/l0ku8k/javier-villamor", {data:[{}],fetch:[],mutations:void 0});

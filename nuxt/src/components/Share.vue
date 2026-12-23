@@ -1,7 +1,7 @@
 <template>
   <div>
     <v-layout class="social-icons">
-      <template v-show="!native">
+      <template v-if="!native">
         <v-flex v-show="isMobile">
           <v-btn
             icon
@@ -121,8 +121,8 @@ export default Vue.extend({
     },
     whatsapp(): void {
       const isMobile = this.isMobile;
-      const url = this.url;
-      const message = this.message;
+      const url = encodeURIComponent(this.url);
+      const message = encodeURIComponent(this.message);
 
       const open = _window.open;
       open &&
@@ -135,32 +135,27 @@ export default Vue.extend({
         );
     },
     telegram(): void {
-      const url = this.url;
-      const message = this.message;
+      const url = encodeURIComponent(this.url);
+      const message = encodeURIComponent(this.message);
 
       const open = _window.open;
       open &&
-        open(
-          "https://telegram.me/share/url?text=" + message + "&amp;url=" + url
-        );
+        open("https://telegram.me/share/url?text=" + message + "&url=" + url);
     },
     facebook(): void {
-      const url = this.url;
+      const url = encodeURIComponent(this.url);
 
       const open = _window.open;
       open && open("https://facebook.com/sharer/sharer.php?u=" + url);
     },
     twitter(): void {
-      const url = this.url;
-      const message = this.message;
+      const url = encodeURIComponent(this.url);
+      const message = encodeURIComponent(this.message);
 
       const open = _window.open;
       open &&
         open(
-          "https://twitter.com/intent/tweet/?text=" +
-            message +
-            "&amp;url=" +
-            url
+          "https://twitter.com/intent/tweet/?text=" + message + "&url=" + url
         );
     },
   },

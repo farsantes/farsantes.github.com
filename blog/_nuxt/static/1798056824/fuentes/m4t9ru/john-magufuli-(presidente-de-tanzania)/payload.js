@@ -1,0 +1,1 @@
+__NUXT_JSONP__("/fuentes/m4t9ru/john-magufuli-(presidente-de-tanzania)", {data:[{}],fetch:[],mutations:void 0});
