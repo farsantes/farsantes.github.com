@@ -118,23 +118,16 @@ export function decode(html: string): string {
 }
 
 export function parseDate(unix: number): string {
-  const now = new Date().getTime() / 1000;
+  if (!unix) return "";
 
-  if (!unix || unix > now) return "";
+  const date = new Date(unix * 1000);
+  if (isNaN(date.getTime())) return "";
 
-  const seconds = now - unix;
-  const minutes = Math.floor(seconds / 60);
-  const hours = Math.floor(minutes / 60);
-  const days = Math.floor(hours / 24);
-
-  if (days === 1) return "1 day ago";
-  if (days > 0) return days + " days ago";
-  if (hours === 1) return "1 hour ago";
-  if (hours > 0) return hours + " hours ago";
-  if (minutes === 1) return "1 minute ago";
-  if (minutes > 0) return minutes + " minutes ago";
-
-  return "a few seconds ago";
+  const months = [
+    "ene", "feb", "mar", "abr", "may", "jun",
+    "jul", "ago", "sep", "oct", "nov", "dic"
+  ];
+  return `${date.getUTCDate()} ${months[date.getUTCMonth()]} ${date.getUTCFullYear()}`;
 }
 </script>
 
@@ -251,9 +244,6 @@ article {
   .children {
     padding-top: 15px;
   }
-}
-article article:nth-of-type(n + 4) {
-  display: none;
 }
 article.evenDepth {
   background-color: #fff;

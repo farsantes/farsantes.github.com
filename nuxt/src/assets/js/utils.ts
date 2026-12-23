@@ -9,22 +9,11 @@ import LocalStorage from "@/libraries/LocalStorage";
 ////////////////////////////////////////////////////////////////////////////////
 
 export const API_URL = process.env.API_URL;
-console.log("process.env.API_URL", API_URL);
 export function apiUrl(): string {
-  let apiUrl = API_URL;
-
-  // HOTFIX PRODUCTION
-  const location = _window.location;
-  if (!API_URL && location && location.host.includes("comoquiero\.")) {
-    const protocol = location.host.includes("comoquiero\.net") ? "https:" : location.protocol;
-    apiUrl = protocol + "//api.comoquiero" + location.host.split("comoquiero")[1];
-  }
-
-  return apiUrl || "https://api.comoquiero.net";
+  return API_URL || "";
 }
 
-export const API_V2_URL = process.env.API_V2_URL || "https://api-v2.comoquiero.net";
-console.log("process.env.API_V2_URL", API_V2_URL);
+export const API_V2_URL = process.env.API_V2_URL || "";
 
 ////////////////////////////////////////////////////////////////////////////////
 
@@ -520,15 +509,7 @@ export function isProduction(): boolean {
   const host = location && location.host;
   if (!host) return ["production", "hotfix"].includes(process.env.NODE_ENV || "");
 
-  if ((!host.includes("comoquiero.cl") && !host.includes("comoquiero.net"))
-    || 0 === host.indexOf("dev.")
-    || 0 === host.indexOf("v2.")
-    || 0 === host.indexOf("beta.")
-    || 0 === host.indexOf("testing.")) {
-    return false;
-  }
-
-  return true;
+  return host.includes("farsantes.github.io");
 }
 
 // https://stackoverflow.com/questions/26150232/resolve-javascript-promise-outside-function-scope

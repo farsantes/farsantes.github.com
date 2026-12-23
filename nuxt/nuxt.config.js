@@ -38,12 +38,11 @@ export default {
   head: {
     htmlAttrs: {
       lang: 'es'
-    }
-  },
-  pwa: {
-    meta: {
-      lang: 'es'
-    }
+    },
+    meta: [
+      { charset: 'utf-8' },
+      { name: 'viewport', content: 'width=device-width, initial-scale=1' }
+    ]
   },
   generate: {
     dir: '../blog',
@@ -77,7 +76,6 @@ export default {
   buildModules: [
     "@nuxt/typescript-build",
     "@nuxtjs/vuetify",
-    "@nuxtjs/pwa",
     '@/modules/generator',
     '@nuxtjs/sitemap',
     '@nuxtjs/google-analytics',
@@ -106,10 +104,12 @@ export default {
     gzip: true,
   },
   build: {
-    extend(config) {
+    extend(config, ctx) {
       config.resolve.alias["vue"] = "vue/dist/vue.common";
       config.stats = "minimal";
-      config.devtool = "#source-map";
+      if (ctx.isDev) {
+        config.devtool = "#source-map";
+      }
       config.node = { fs: "empty" };
     },
   },

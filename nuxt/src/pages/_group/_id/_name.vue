@@ -132,12 +132,12 @@ export default Vue.extend({
       selftext = selftext.replace(/&amp;#x200B;/g, "");
 
       selftext = selftext.replace(
-        /(!?)\[([^\]]*)\]\((https?:\/\/[^\s)]+\.(?:jpg|jpeg|png|svg)[^\s)]*)\)/gim,
+        /(!?)\[([^\]]*)\]\(((?:https?:\/\/|\/)[^\s)]+\.(?:jpg|jpeg|png|webp|svg)[^\s)]*)\)/gim,
         "![$2]($3)"
       );
 
-      const replacePattern = /(^| )([a-zA-Z0-9\:\/\.\-\_]+(\.jpg|\.jpeg|\.png|\.svg).*)( |$)/gim;
-      selftext = selftext.replace(replacePattern, "$1![]($2)$4");
+      const replacePattern = /(^| )([a-zA-Z0-9\:\/\.\-\_]+\.(?:jpg|jpeg|png|webp|svg)(?:\?[^\s)]*)?)( |$)/gim;
+      selftext = selftext.replace(replacePattern, "$1![]($2)$3");
 
       const md = new MarkdownIt();
       return md.render(selftext);

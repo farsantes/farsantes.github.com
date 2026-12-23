@@ -37,7 +37,7 @@
       <!-- <v-app-bar-nav-icon v-else @click="dialog = true" /> -->
     </v-app-bar>
 
-    <v-main>
+    <v-main :style="xs ? 'padding-bottom: 64px' : ''">
       <v-container style="margin-top: 10px; max-width: 900px">
         <nuxt keep-alive />
       </v-container>
@@ -57,7 +57,7 @@
       </div>
     </v-footer>
 
-    <v-bottom-navigation app fixed>
+    <v-bottom-navigation v-if="xs" app fixed>
       <!-- SOURCES -->
       <v-btn to="/fuentes">
         <span>Fuentes</span>
