@@ -1,1 +1,0 @@
-window.__NUXT__={staticAssetsBase:"\u002Fblog\u002F_nuxt\u002Fstatic\u002F1798062978",layout:"default",error:null,serverRendered:true,routePath:"\u002Fexplicaciones\u002Fmm1e94\u002Fvacunas-del-covid-19-han-provocado-decenas-de-enfermedades",config:{},__i18n:{langs:{}}};

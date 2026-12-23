@@ -129,7 +129,7 @@ const fuentes = [
   },
   {
     id: "l0kpeb",
-    name: "Daniel Estulín",
+    name: "Daniel Estulin",
     image: "/blog/images/d0d347gltac61.jpg",
     audience: "73.000 (youtube video)",
     tags: ["control-del-bitcoin", "covid-arma-biologica"]

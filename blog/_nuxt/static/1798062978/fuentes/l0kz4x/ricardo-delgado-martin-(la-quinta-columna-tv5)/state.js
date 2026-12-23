@@ -1,1 +1,0 @@
-window.__NUXT__={staticAssetsBase:"\u002Fblog\u002F_nuxt\u002Fstatic\u002F1798062978",layout:"default",error:null,serverRendered:true,routePath:"\u002Ffuentes\u002Fl0kz4x\u002Fricardo-delgado-martin-(la-quinta-columna-tv5)",config:{},__i18n:{langs:{}}};
